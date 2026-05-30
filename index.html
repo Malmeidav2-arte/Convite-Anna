@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arraiá da Anna Clara</title>
+
+<style>
+body{
+margin:0;
+font-family: Arial;
+background: linear-gradient(#fff7ed, #ffe4ec);
+text-align:center;
+}
+
+header{
+background:#d7a6b3;
+color:white;
+padding:25px;
+font-size:24px;
+font-weight:bold;
+}
+
+section{
+background:white;
+margin:15px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+img{
+width:100%;
+border-radius:12px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 18px;
+background:#b46b7a;
+color:white;
+border-radius:10px;
+text-decoration:none;
+margin-top:10px;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:14px;
+border-radius:50px;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<header>🌸 Arraiá da Anna Clara 🌸</header>
+
+<section>
+<h2>⏳ Contagem</h2>
+<p id="contador"></p>
+</section>
+
+<section>
+<h2>👶 Ana Clara</h2>
+<img src="ana.png">
+</section>
+
+<section>
+<h2>🎨 Caricatura</h2>
+<img src="caricatura.png">
+</section>
+
+<section>
+<h2>📅 Informações</h2>
+<p>11/06/2026 - 18h</p>
+<p>Viver Ananindeua Bosque Residencial</p>
+</section>
+
+<section>
+<h2>🎁 Mimos</h2>
+<p>Roupas 1 a 3 anos • Brinquedos 1 a 2 anos • Sapato 20-22</p>
+</section>
+
+<section>
+<h2>🎵 Música</h2>
+<audio controls autoplay loop>
+<source src="musica.mp3" type="audio/mpeg">
+</audio>
+</section>
+
+<a class="whatsapp" href="https://wa.me/5591985398261">
+💬
+</a>
+
+<script>
+var data = new Date("2026-06-11T18:00:00").getTime();
+
+setInterval(function(){
+var agora = new Date().getTime();
+var dist = data - agora;
+
+var dias = Math.floor(dist/(1000*60*60*24));
+document.getElementById("contador").innerHTML = dias + " dias restantes 🎉";
+},1000);
+</script>
+
+</body>
+</html>
